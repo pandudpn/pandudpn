@@ -44,8 +44,11 @@ I build tools I want to use. Most start on my own machine, and the ones that sur
     "OAuth 2.0", "Digital signatures", "Refresh token rotation", "HashiCorp Vault",
     "OpenBao", "External Secrets", "Gitleaks"
   ],
+  "tests": [
+    "pytest", "Appium", "Allure", "Locust"
+  ],
   "ci": [
-    "GitHub Actions", "GitLab CI", "Jenkins", "fastlane", "pytest", "Appium", "Locust"
+    "GitHub Actions", "GitLab CI", "Jenkins", "fastlane"
   ]
 }
 ```
